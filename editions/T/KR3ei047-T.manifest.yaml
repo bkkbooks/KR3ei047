@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR3ei047/T/v1
+canonical_location: https://kanripo.org/bkk/KR3ei047/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 程門雪遺稿
+  identifiers:
+    krp: KR3ei047
+  tags:
+    kr-categories: KR3ei
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ei047.xml
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 1, filename: KR3ei047_001-T.yaml, hash: 'sha256:4134ffce7504a797ff29b9d9f5cf242038e6a27671b1e57edc677c52b5a80f79'}
+table_of_contents: []
+hash: sha256:0ad82c51328660ed8c62ddf15bd28d4a52dab8784df420f273224237d10653d9

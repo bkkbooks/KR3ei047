@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3ei047/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 程門雪遺稿
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ei047.xml
+hash: sha256:4134ffce7504a797ff29b9d9f5cf242038e6a27671b1e57edc677c52b5a80f79
