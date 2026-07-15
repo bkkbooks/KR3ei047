@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ei047/v1
 canonical_location: https://kanripo.org/bkk/KR3ei047/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 程門雪遺稿
   identifiers:
@@ -20,4 +20,4 @@ assets:
     filename: KR3ei047_001.yaml
     hash: sha256:4134ffce7504a797ff29b9d9f5cf242038e6a27671b1e57edc677c52b5a80f79
 table_of_contents: []
-hash: sha256:7d823f69da3a4ee633d19983e5f0da38a4052350565e63bd282f2acaf9f39b70
+hash: sha256:cf5cea5ba4b4e3aebfb539c2fc11ef586402b7a19e7850b445b48aa5fa292a16
